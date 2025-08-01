@@ -16,20 +16,6 @@
 │   │   ├── back_arrow_icon.png
 │   │   ├── bell_icon.svg
 │   │   ├── cards
-│   │   │   ├── card1.jpg
-│   │   │   ├── card10.jpg
-│   │   │   ├── card11.jpg
-│   │   │   ├── card12.jpg
-│   │   │   ├── card13.jpg
-│   │   │   ├── card14.jpg
-│   │   │   ├── card2.jpg
-│   │   │   ├── card3.jpg
-│   │   │   ├── card4.jpg
-│   │   │   ├── card5.jpg
-│   │   │   ├── card6.jpg
-│   │   │   ├── card7.jpg
-│   │   │   ├── card8.jpg
-│   │   │   ├── card9.jpg
 │   │   │   └── Cards_data.js
 │   │   ├── caret_icon.svg
 │   │   ├── facebook_icon.png

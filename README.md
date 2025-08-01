@@ -17,3 +17,9 @@ A Netflix-inspired UI built with **ReactJS**, powered by **TMDB API** for fetchi
 - **Authentication:** Firebase Auth
 - **API Provider:** TMDB API
 - **Icons & Images:** Static assets & TMDB thumbnails
+
+## 🚀 Deployment
+
+The project is live at:  
+🔗 [https://netflix-clone-tau-jade-89.vercel.app/](https://netflix-clone-tau-jade-89.vercel.app/)
+
